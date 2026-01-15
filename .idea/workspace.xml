@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6d059360-2fe1-4af3-9999-496fb0ded04d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/git_toolbox_blame.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pomodoro/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pomodoro/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pomodoro/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pomodoro/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pomodoro/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pomodoro/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pomodoro/src/main/java/pomodoro_api/pomodoro/PomodoroApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pomodoro/src/main/java/pomodoro_api/pomodoro/controller/HealthController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pomodoro/src/main/java/pomodoro_api/pomodoro/controller/PomodoroSessionController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pomodoro/src/main/java/pomodoro_api/pomodoro/model/PomodoroSession.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pomodoro/src/main/java/pomodoro_api/pomodoro/repository/PomodoroSessionRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pomodoro/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pomodoro/src/test/java/pomodoro_api/pomodoro/PomodoroApplicationTests.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="3824320KQsTBQ9DvDcctD9scBag" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.PomodoroApplication.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/Viviana/Documents/Landings/pomodoro-app-backend",
+    "settings.editor.selected.configurable": "inlay.hints"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Viviana\Documents\Landings\pomodoro-app-backend\pomodoro\src\main\java" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="PomodoroApplication" type="Application" factoryName="Application" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="21" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="pomodoro_api.pomodoro.PomodoroApplication" />
+      <module name="pomodoro" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="pomodoro_api.pomodoro.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="pomodoro-app-backend" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="pomodoro-app-backend" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6d059360-2fe1-4af3-9999-496fb0ded04d" name="Changes" comment="" />
+      <created>1724896514866</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1724896514866</updated>
+    </task>
+    <servers />
+  </component>
+</project>
